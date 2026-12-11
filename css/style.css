@@ -15,11 +15,10 @@ body {
     color: #1e293b;
     line-height: 1.6;
 }
-
 .section-title {
     text-align: center;
     color: #003b49;
-    margin-bottom: 2.2rem;
+    margin-bottom: 2rem;
     font-size: 1.6rem;
 }
 
@@ -93,16 +92,14 @@ nav a:hover, nav a.home {
 }
 
 .se1 h1 {
-    font-size: 32px;
-    margin-bottom: 15px;
+    font-size: 2rem;
+    margin-bottom: 1rem;
 }
-
 .page-section1 p {
-    font-size: 18px;
+    font-size: 1.125rem;
     max-width: 700px;
-    margin: 0 auto 25px;
+    margin: 0 auto 1.5rem;
 }
-
 
 .about, .btn {
     display: inline-block;
