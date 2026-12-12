@@ -28,7 +28,10 @@ body {
     padding: 0 20px;
 }
 
-
+.login-box {
+    max-width: 480px;
+    margin: 0 auto;
+}
 
 header {
     background-color: #ffffff;
