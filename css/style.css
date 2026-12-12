@@ -33,6 +33,17 @@ body {
     margin: 0 auto;
 }
 
+.login-msg {
+    display: none;
+    margin-top: 12px;
+    color: green;
+    font-weight: bold;
+}
+
+.login-msg:target {
+    display: block;
+}
+
 header {
     background-color: #ffffff;
     border-bottom: 2px solid #e2e8f0;
